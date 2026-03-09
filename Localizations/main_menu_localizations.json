@@ -1,0 +1,26 @@
+{
+  "ee": [
+    "Eraklient",
+    "Äriklient",
+    "Info ja Abi",
+    "Coop Pank",
+    "Investor",
+    "Coop"
+  ],
+  "ru": [
+    "Частный клиент",
+    "Бизнес-клиент",
+    "Инфо",
+    "Coop Pank",
+    "Инвестор",
+    "Coop"
+  ],
+  "en": [
+    "Private client",
+    "Business client",
+    "Help and info",
+    "Coop Pank",
+    "Investor",
+    "Coop"
+  ]
+}
